@@ -1,0 +1,50 @@
+# trmnl-serverless provisioning values: EXAMPLE ONLY, every value below is a placeholder.
+#
+# The device stores these in its own flash (NVS) and nowhere else. tools/provision.sh reads each
+# key from the macOS Keychain (account "trmnl", service "trmnl-<key>") and sends it over USB serial.
+# Non-Mac users type or paste the same "key=value" lines into a serial terminal (see README).
+#
+# SECRETS: wilma1_url, wilma2_url and family_url are private calendar links that anyone holding
+# the link can read. Wi-Fi details and the coordinates are private too. Never commit real values.
+# Copy this file to a name that is NOT *.example (it is git-ignored) if you want a local scratch copy.
+#
+# Format: one key=value per line; no spaces around "="; no quotes; no line breaks inside a value.
+# Text values (names, pet_text) may contain UTF-8 characters only from Latin-1 (for example å, ä, ö are fine).
+
+# Wi-Fi network name. REQUIRED. Max 32 bytes. The ESP32-S3 supports 2.4 GHz networks only.
+wifi_ssid=MyHomeWifi
+
+# Wi-Fi password. Optional (leave the key out for an open network). Max 63 bytes. SECRET.
+wifi_pass=change-me-wifi-password
+
+# Latitude for the weather forecast, decimal degrees, -90 to 90. REQUIRED. (Example: Turku market square.)
+lat=60.4515
+
+# Longitude for the weather forecast, decimal degrees, -180 to 180. REQUIRED.
+lon=22.2670
+
+# Wilma schedule calendar (iCal/ICS link) for the first child. Optional. Max 255 bytes. SECRET.
+wilma1_url=https://example.invalid/wilma/child-one.ics
+
+# Display name of the first child, shown on the screen. Optional. Max 32 bytes, Latin-1.
+wilma1_name=Alex
+
+# Wilma schedule calendar (iCal/ICS link) for the second child. Optional. Max 255 bytes. SECRET.
+wilma2_url=https://example.invalid/wilma/child-two.ics
+
+# Display name of the second child. Optional. Max 32 bytes, Latin-1.
+wilma2_name=Sam
+
+# Private iCal link of the shared family calendar (for example a Google Calendar "secret address
+# in iCal format"). Optional. Max 255 bytes. SECRET.
+family_url=https://example.invalid/family/private-calendar.ics
+
+# Free text, reserved: the key is accepted and stored but the current layout does not show it.
+# Optional. Max 120 bytes, Latin-1.
+pet_text=Bud goes out after school
+
+# Display name of a third child whose box is fed only by the family calendar. Optional. Max 32 bytes, Latin-1.
+child3_name=Robin
+
+# Not in this file: the birthday and name-day list ("people") is the 12th key. It has its own
+# format and template: see examples/people.example and the README.

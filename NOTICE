@@ -1,0 +1,39 @@
+trmnl-serverless
+Copyright 2026 Minna Blomster
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This project contains, adapts or downloads the following third-party material.
+None of it is modified except where stated.
+
+Included in this repository
+---------------------------
+* include/driver.h
+  Two configuration defines taken from the configurator of Seeed_GFX
+  (https://github.com/Seeed-Studio/Seeed_GFX, tag V3.1.0, commit
+  0b13b21f284c9bce3351b394bbd871b688d6aec7) for the "TRMNL 7.5" (OG) DIY Kit.
+  The file header names the exact source locations.
+
+* include/fonts/*.h
+  Bitmap font headers generated from the DejaVu fonts, version 2.37
+  (Copyright (c) Bitstream, Inc.; glyphs from Arev fonts Copyright (c) Tavmjong Bah;
+  DejaVu changes are in the public domain), converted with the fontconvert tool of
+  Adafruit-GFX-Library 1.13.0 (BSD licence). The DejaVu licence is kept in
+  include/fonts/DejaVu-LICENSE.txt and must accompany any redistribution of these headers.
+
+* include/certs/*.pem
+  Public root CA certificates (no private keys), exported from the operating system
+  trust store, embedded so the device can verify TLS connections.
+
+Downloaded at build time (not part of this repository)
+-----------------------------------------------------
+* Seeed_GFX, pinned to the commit above, fetched by PlatformIO from
+  https://github.com/Seeed-Studio/Seeed_GFX . It is derived from TFT_eSPI and carries
+  its own licence terms (BSD/MIT-style, see license.txt in that repository).
+
+* Unity 2.6.1 (ThrowTheSwitch), MIT licence, used by the host-side tests.
+  Copyright (c) 2007-25 Mike Karlesky, Mark VanderVoord, Greg Williams.
+
+* PlatformIO Core and the espressif32 platform (Apache-2.0), including the Arduino core
+  for ESP32 (LGPL-2.1) and ESP-IDF (Apache-2.0). They are installed by PlatformIO on the
+  build machine and are not redistributed here.

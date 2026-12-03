@@ -1,0 +1,17 @@
+# build and editor
+.pio/
+.vscode/
+.venv/
+.DS_Store
+
+# secrets and local configuration: only the *.example templates are tracked
+secrets*
+/provisioning*
+/people*
+examples/*
+!examples/*.example
+
+# firmware build artefacts
+*.bin
+*.elf
+*.map

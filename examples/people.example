@@ -1,0 +1,19 @@
+# Birthdays, anniversaries and name days. All people below are fictional.
+#
+# One entry per line:  MMDD;name;year;fiMMDD;svMMDD[;kind]
+#   MMDD     birthday or anniversary date (month and day, e.g. 0614), may be empty
+#   name     display name, 1 to 32 bytes, Latin-1 characters only (no ';' or '|')
+#   year     birth or start year, 1900 to 2099, may be empty (the age is then not shown)
+#   fiMMDD   Finnish name day (MMDD), may be empty
+#   svMMDD   Swedish name day (MMDD), may be empty
+#   kind     empty or B = birthday (default); A = anniversary (needs MMDD, name-day fields empty)
+# At least one date is required per entry. Blank lines and lines starting with # are ignored.
+# The whole list may be at most 1500 characters. The device shows the next 15 days.
+#
+# Copy this file to ~/trmnl-private/people.txt (outside the repository), edit it and run:
+#   chmod 600 ~/trmnl-private/people.txt
+0614;Alex;1990;0211;0211
+0320;Sam;2012;;
+0910;Robin;;0704;0705
+;Kim;;0527;0527
+0505;Alex and Sam;2014;;;A
