@@ -1,5 +1,8 @@
 # trmnl-serverless
 
+![trmnl-serverless on a TRMNL 7.5" display](docs/dashboard-photo.jpg)
+*Photo of the device. AI-edited: personal names and birthday reminders masked.*
+
 A standalone ESP32-S3 firmware for TRMNL-style e-ink displays that shows family calendars (Wilma schedules and private iCal links), the weather and birthdays on one screen, with no server in between. The device wakes up, joins Wi-Fi, fetches the calendars and the weather itself, draws the screen, and goes back to deep sleep. Everything it needs (Wi-Fi, calendar links, location) is stored only in the device's own flash. The on-screen text is Swedish, the weather comes from the Finnish Meteorological Institute (FMI) open data, and name days are Finnish and Swedish, so the defaults suit Finland.
 
 ## Hardware and toolchain
